@@ -1,0 +1,13 @@
+# Record Management System data file v1
+1|Dune|Frank Herbert|1965|Science fiction|3
+2|The Hobbit|J.R.R. Tolkien|1937|Fantasy|2
+3|1984|George Orwell|1949|Dystopia|4
+4|Pride and Prejudice|Jane Austen|1813|Romance|2
+5|Cien años de soledad|Gabriel García Márquez|1967|Magical realism|1
+6|The Pragmatic Programmer|Andrew Hunt, David Thomas|1999|Software|5
+7|Clean Code|Robert C. Martin|2008|Software|3
+8|Structures: Or Why Things Don't Fall Down|J.E. Gordon|1978|Engineering|2
+9|To Kill a Mockingbird|Harper Lee|1960|Classic|2
+10|The Design of Everyday Things|Don Norman|1988|Design|1
+11|Brave New World|Aldous Huxley|1932|Dystopia|2
+12|The C++ Programming Language|Bjarne Stroustrup|2013|Software|4

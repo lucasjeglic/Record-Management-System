@@ -1,0 +1,13 @@
+build/
+cmake-build-*/
+.vs/
+out/
+*.o
+*.obj
+*.exe
+.DS_Store
+records.txt
+records.txt.bak
+records.txt.tmp
+books.csv
+Record-Management-System.pdf
